@@ -163,34 +163,6 @@ Seeking an entry-level SOC Analyst, Cybersecurity Analyst, or Security Operation
 
 [Explore All Projects](https://fhariyaz0802-dev.github.io/portfolio-site/#projects)
 
----
-
-## Cybersecurity Articles & Case Studies
-
-### Inside the SOC — Beyond the Alert
-
-An independent cybersecurity learning series exploring real-world security incidents, threat detection, security monitoring, and incident response.
-
-### Case 001
-
-**We Trust Uber With Our Data. But Who Else Has Access?**
-
-Published on Medium | November 24, 2026
-
-**Key Topics:**
-
-- Third-party security risks
-- Compromised credentials
-- Unauthorized access
-- SOC monitoring and threat detection
-- Hypothetical incident investigation
-- Preventive cybersecurity controls
-
-Through publicly available sources and AI-assisted learning, I am developing my cybersecurity research, analytical thinking, incident investigation, and technical communication skills.
-
-[Read Full Article](https://medium.com/@fhariyaz0802/we-trust-uber-with-our-data-but-who-else-has-access-d048aa662d5e)
-
-[Explore My Medium Profile](https://medium.com/@fhariyaz0802)
 
 ---
 
@@ -278,7 +250,6 @@ India | 2019 – 2023
 - [Professional Portfolio](https://fhariyaz0802-dev.github.io/portfolio-site/)
 - [GitHub](https://github.com/fhariyaz0802-dev)
 - [TryHackMe](https://tryhackme.com/p/fhariyazabdul)
-- [Medium](https://medium.com/@fhariyaz0802)
 - [Email](mailto:fhariyaz0802@gmail.com)
 
 ---
