@@ -1,18 +1,89 @@
-
 # Fhariyazunnisa Abdul
 
-### Cybersecurity Portfolio | Aspiring SOC Analyst
+### SAL1 Certified | Cybersecurity | Security Operations | Threat Detection
 
-**M.S. in Management Information Systems**  
-Auburn University at Montgomery | May 2026
+M.S. in Management Information Systems  
+Auburn University at Montgomery | May 2026 Graduate
 
-Welcome to my cybersecurity portfolio!
+TryHackMe Security Analyst (SAL1) Certified  
+Women in CyberSecurity (WiCyS) Member
 
-I am an aspiring SOC Analyst with a Master's degree in Management Information Systems and a strong interest in security operations, threat detection, incident investigation, and log analysis.
+[Portfolio Website](https://fhariyaz0802-dev.github.io/portfolio-site/) |
+[TryHackMe](https://tryhackme.com/p/fhariyazabdul) |
+[Medium](https://medium.com/@fhariyaz0802)
 
-This portfolio showcases my hands-on cybersecurity projects, technical skills, investigation methodologies, and security documentation.
+---
 
-[View My Portfolio Website](https://fhariyaz0802-dev.github.io/portfolio-site/) | [LinkedIn](https://www.linkedin.com/in/fhariyazunnisa-abdul) | [GitHub](https://github.com/fhariyaz0802-dev)
+## About Me
+
+I am a Management Information Systems graduate with a TryHackMe Security Analyst (SAL1) certification and a strong interest in defensive cybersecurity, security operations, threat detection, and incident response.
+
+My hands-on cybersecurity experience through practical labs and independent projects focuses on SIEM monitoring, authentication log analysis, alert triage, threat hunting, phishing investigation, endpoint security, and incident documentation.
+
+I have successfully earned the TryHackMe Security Analyst (SAL1) certification and completed the SOC Level 1 Learning Path, strengthening my practical security investigation and analytical skills.
+
+I am continuously developing my cybersecurity expertise through hands-on labs, security challenges, independent case studies, and technical writing.
+
+---
+
+## Career Objective
+
+Seeking an entry-level SOC Analyst, Cybersecurity Analyst, or Security Operations Analyst opportunity where I can apply my technical knowledge, practical certification, and hands-on project experience to security monitoring, threat detection, incident investigation, and organizational cyber defense.
+
+---
+
+## Certifications & Professional Training
+
+### TryHackMe — Security Analyst (SAL1)
+
+**Professional Certification | December 31, 2026**
+
+- Issuing organization: TryHackMe
+- Credential ID: THM-6b35abdf8d4853243263c16f
+- Successfully completed a practical, exam-based security analyst assessment.
+- Demonstrated practical security analysis and investigation skills.
+- Focus areas include:
+  - SOC alert triage
+  - Security monitoring
+  - SIEM and log analysis
+  - Threat detection
+  - Phishing investigation
+  - Incident investigation
+  - Incident reporting and escalation
+
+### TryHackMe — SOC Level 1 Learning Path
+
+**Certificate of Completion | December 30, 2026**
+
+- Training duration: 65 hours and 29 minutes.
+- Completed hands-on defensive cybersecurity training.
+- Practiced security monitoring, log analysis, network traffic analysis, endpoint investigations, and SOC workflows.
+
+### Additional Professional Training
+
+- AWS Academy Cloud Foundations
+- Cisco CCNAv7: Introduction to Networks
+- TryHackMe Defensive Toolsmith
+
+[View My TryHackMe Profile](https://tryhackme.com/p/fhariyazabdul)
+
+---
+
+## Technical Skills
+
+| Category | Skills |
+|---|---|
+| SIEM & Monitoring | Splunk Enterprise, Splunk Cloud, Microsoft Sentinel, SPL, KQL |
+| Security Operations | Alert Triage, Security Monitoring, Log Analysis, Threat Detection |
+| Incident Response | Incident Investigation, Alert Classification, Escalation, Incident Documentation |
+| Threat Intelligence | Indicators of Compromise (IOCs), MITRE ATT&CK Fundamentals, VirusTotal |
+| Network Security | Wireshark, TCP/IP, DNS Analysis, Packet Inspection, Firewalls, VPNs |
+| Endpoint Security | Windows Event Viewer, Windows Security Logs, Sysmon, Active Directory Fundamentals |
+| Operating Systems | Windows, Linux Fundamentals |
+| Cloud Security | Microsoft Azure, Azure Log Analytics |
+| Email Security | Phishing Analysis, Email Headers, SPF, DKIM, DMARC |
+| Programming | Python, Pandas, SQL Fundamentals |
+| Documentation | Incident Reporting, GitHub, Markdown, Technical Writing |
 
 ---
 
@@ -20,294 +91,201 @@ This portfolio showcases my hands-on cybersecurity projects, technical skills, i
 
 ### 1. Splunk SOC Brute-Force Detection
 
-**Tools:** Splunk, SPL, Windows Authentication Logs
+**Tools:** Splunk Enterprise, SPL, Windows Authentication Logs
 
-**Project Overview:**
+- Analyzed simulated Windows authentication events and failed login attempts.
+- Developed SPL queries to identify suspicious authentication patterns.
+- Implemented threshold-based brute-force detection.
+- Created security monitoring dashboards.
+- Documented investigation findings and potential response actions.
 
-Developed a hands-on SOC monitoring project focused on detecting suspicious authentication activity using Splunk.
-
-**Key Activities:**
-- Analyzed failed login events using Windows Event ID 4625.
-- Investigated suspicious source IP addresses and targeted accounts.
-- Developed SPL queries to identify repeated failed authentication attempts.
-- Created a Splunk monitoring dashboard.
-- Implemented a five-minute threshold-based detection.
-- Documented investigation findings and detection results.
-
-**Skills Demonstrated:**
-- SIEM Monitoring
-- Search Processing Language (SPL)
-- Security Log Analysis
-- Brute-Force Detection
-- SOC Investigation
-
-[View Splunk SOC Project](https://github.com/fhariyaz0802-dev/Splunk-SOC-Brute-Force-Detection)
-
----
+[View Project](https://github.com/fhariyaz0802-dev/Splunk-SOC-Brute-Force-Detection)
 
 ### 2. Microsoft Sentinel SOC Monitoring & Brute-Force Detection
 
-**Tools:** Microsoft Sentinel, Azure Log Analytics, Kusto Query Language (KQL), Simulated Windows Security Events
+**Tools:** Microsoft Sentinel, KQL, Azure Log Analytics
 
-**Project Overview:**
+- Practiced SIEM monitoring using Microsoft Sentinel.
+- Developed KQL queries to investigate simulated authentication events.
+- Correlated failed login attempts followed by a successful login.
+- Documented suspicious authentication patterns and incident findings.
+- Explored MITRE ATT&CK mapping for brute-force activity.
 
-Developed a hands-on SOC investigation project using Microsoft Sentinel and KQL to detect simulated brute-force authentication activity and investigate a successful login following multiple failed attempts.
+[View Project](https://github.com/fhariyaz0802-dev/Microsoft-Sentinel-SOC-Detection)
 
-**Key Activities:**
-- Configured an Azure Log Analytics workspace and enabled Microsoft Sentinel.
-- Created simulated Windows authentication events using KQL `datatable`.
-- Analyzed failed authentication attempts using Windows Event ID 4625.
-- Detected six failed login attempts targeting the `admin` account from IP address `192.0.2.10`.
-- Investigated authentication timestamps and login patterns.
-- Correlated failed authentication events with a successful login using Event ID 4624.
-- Used KQL `join`, `summarize`, and time-based filtering.
-- Created a SOC incident investigation report.
-- Documented detection queries and investigation screenshots.
+### 3. SOC Analyst Home Lab — Splunk
 
-**Investigation Findings:**
-- Affected Account: `admin`
-- Source IP: `192.0.2.10` (test/documentation IP)
-- Failed Login Attempts: 6
-- First Failed Login: 10:00 UTC
-- Last Failed Login: 10:05 UTC
-- Successful Login: 10:06 UTC
-- Assessment: Suspicious authentication pattern in simulated data; no actual compromise established.
+**Tools:** Splunk Cloud, SPL, Windows Security Logs
 
-**Skills Demonstrated:**
-- Microsoft Sentinel
-- Azure Log Analytics
-- Kusto Query Language (KQL)
-- SIEM Monitoring
-- Authentication Event Correlation
-- Brute-Force Pattern Detection
-- Incident Investigation
-- SOC Incident Reporting
+- Practiced SIEM monitoring and security log analysis.
+- Investigated suspicious authentication patterns.
+- Developed dashboards to monitor failed login activity.
+- Configured scheduled security alerts in a lab environment.
+- Explored SOC investigation and alert triage workflows.
 
-**Deliverables:**
-- KQL detection queries
-- Investigation screenshots
-- SOC incident investigation report
-- GitHub documentation
+### 4. Windows Security Log Analysis
 
-[View Microsoft Sentinel SOC Project](https://github.com/fhariyaz0802-dev/Microsoft-Sentinel-SOC-Detection)
+**Tools:** Windows Event Viewer, Sysmon, Windows Security Logs
 
-**Note:** This project uses simulated authentication events rather than live production security logs.
-
----
-
-### 3. SOC Analyst Home Lab - Splunk
-
-**Tools:** Splunk, SIEM, Security Logs, SOC Monitoring
-
-**Project Overview:**
-
-A SOC Analyst home lab focused on developing practical security monitoring and log investigation skills using Splunk.
-
-**Focus Areas:**
-- SIEM monitoring workflows
-- Security event investigation
-- Log analysis
-- SOC analyst fundamentals
-- Security detection concepts
-
-**Skills Demonstrated:**
-- Splunk
-- SIEM Fundamentals
-- Security Monitoring
-- Log Investigation
-- SOC Analysis
-
-[View SOC Analyst Home Lab](https://github.com/fhariyaz0802-dev/SOC-Analyst-Home-Lab-Splunk)
-
----
-
-### 4. Active Directory & Windows Logs Detection Lab
-
-**Tools:** Active Directory, Windows Security Logs, Windows Event Viewer
-
-**Project Overview:**
-
-A security monitoring lab focused on Windows authentication events, Active Directory activity, and security event investigation.
-
-**Focus Areas:**
-- Windows authentication monitoring
-- Active Directory security concepts
-- Failed and successful login events
-- Security log analysis
-- Suspicious authentication patterns
-
-**Skills Demonstrated:**
-- Active Directory
-- Windows Event Logs
-- Authentication Monitoring
-- Security Event Analysis
-- Detection Fundamentals
-
-[View Active Directory & Windows Logs Project](https://github.com/fhariyaz0802-dev/Active-Directory-Windows-Logs-Detection-Lab)
-
----
+- Reviewed Windows security events and endpoint telemetry.
+- Analyzed successful and failed authentication attempts.
+- Investigated suspicious account activity.
+- Examined process creation and command-line activity.
+- Practiced endpoint security monitoring and investigation.
 
 ### 5. Threat Hunting with Wireshark
 
-**Tools:** Wireshark, DNS, Packet Analysis
+**Tools:** Wireshark, DNS, Network Packet Analysis
 
-**Project Overview:**
-
-Performed network traffic analysis to identify suspicious communication patterns and investigate potential security indicators.
-
-**Key Activities:**
-- Captured and analyzed network traffic.
-- Investigated suspicious DNS query patterns.
-- Examined network packets for unusual activity.
-- Documented findings and potential security indicators.
-
-**Skills Demonstrated:**
-- Network Traffic Analysis
-- Wireshark
-- DNS Investigation
-- Threat Hunting
-- Packet Inspection
-
-[View Threat Hunting Project](https://github.com/fhariyaz0802-dev/Threat-Hunting-Wireshark)
-
----
+- Analyzed network traffic and DNS communication.
+- Investigated suspicious network patterns.
+- Applied packet filters to identify relevant network activity.
+- Practiced network-based threat hunting and traffic analysis.
 
 ### 6. Phishing Email Analysis
 
-**Tools:** VirusTotal, SPF, DKIM, DMARC
+**Tools:** VirusTotal, Email Header Analysis, SPF, DKIM, DMARC
 
-**Project Overview:**
-
-Investigated suspicious email characteristics to identify potential phishing indicators and email spoofing attempts.
-
-**Key Activities:**
-- Analyzed suspicious email headers.
-- Identified spoofed sender domains.
-- Investigated suspicious URLs and IP addresses.
-- Documented indicators of compromise.
-
-**Skills Demonstrated:**
-- Phishing Investigation
-- Email Security
-- Threat Intelligence
-- Indicator Analysis
-
-[View Phishing Email Analysis Project](https://github.com/fhariyaz0802-dev/phishing-email-analysis-project)
-
----
+- Examined suspicious email headers and URLs.
+- Explored domain and IP reputation using VirusTotal.
+- Reviewed SPF, DKIM, and DMARC authentication results.
+- Identified potential indicators of compromise.
+- Documented phishing investigation findings.
 
 ### 7. Credit Card Fraud Detection
 
-**Tools:** Python, Pandas, NumPy, Scikit-learn, Tkinter
+**Tools:** Python, Pandas, Scikit-learn, Tkinter
 
-**Project Overview:**
+- Applied machine learning techniques to fraudulent transaction detection.
+- Performed data preprocessing and classification.
+- Explored suspicious transaction patterns.
+- Developed a graphical user interface for fraud detection.
 
-Co-developed a machine learning system designed to identify potentially fraudulent credit card transactions.
-
-**Key Activities:**
-- Analyzed over 284,000 anonymized transactions.
-- Performed data preprocessing and exploratory analysis.
-- Trained a Random Forest/CART classifier.
-- Developed a Tkinter interface for predictions.
-
-**Skills Demonstrated:**
-- Python Programming
-- Data Analysis
-- Machine Learning
-- Fraud Detection
-- Scikit-learn
-
-**Project Repository:** Link to be added.
+[Explore All Projects](https://fhariyaz0802-dev.github.io/portfolio-site/#projects)
 
 ---
 
-## Technical Skills
+## Cybersecurity Articles & Case Studies
 
-**SIEM & Security Monitoring**
-- Microsoft Sentinel
-- Splunk
-- Kusto Query Language (KQL)
-- Search Processing Language (SPL)
-- Security Event Monitoring
-- Authentication Log Analysis
+### Inside the SOC — Beyond the Alert
 
-**Cybersecurity & SOC**
-- SOC Fundamentals
-- Threat Detection
-- Brute-Force Pattern Detection
-- Incident Investigation
-- Security Event Correlation
-- Incident Documentation
-- Phishing Analysis
+An independent cybersecurity learning series exploring real-world security incidents, threat detection, security monitoring, and incident response.
 
-**Network Security**
-- Wireshark
-- DNS Analysis
-- Network Traffic Analysis
-- Packet Inspection
-- Network Security Fundamentals
+### Case 001
 
-**Endpoint & Operating Systems**
-- Windows Security Event Viewer
-- Sysmon
-- Active Directory
-- Windows Authentication Events
-- Windows 11
+**We Trust Uber With Our Data. But Who Else Has Access?**
 
-**Cloud & Security Platforms**
-- Microsoft Azure
-- Azure Log Analytics
-- Microsoft Sentinel
+Published on Medium | November 24, 2026
 
-**Programming & Data Analysis**
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- SQL Fundamentals
+**Key Topics:**
 
-**Documentation & Version Control**
-- GitHub
-- Markdown
-- SOC Incident Reporting
-- Technical Documentation
+- Third-party security risks
+- Compromised credentials
+- Unauthorized access
+- SOC monitoring and threat detection
+- Hypothetical incident investigation
+- Preventive cybersecurity controls
+
+Through publicly available sources and AI-assisted learning, I am developing my cybersecurity research, analytical thinking, incident investigation, and technical communication skills.
+
+[Read Full Article](https://medium.com/@fhariyaz0802/we-trust-uber-with-our-data-but-who-else-has-access-d048aa662d5e)
+
+[Explore My Medium Profile](https://medium.com/@fhariyaz0802)
+
+---
+
+## Cybersecurity Internship
+
+### Palo Alto Networks Cybersecurity Academy
+
+**AICTE–EduSkills | Virtual Internship**
+
+March 2022 – May 2023
+
+- Developed foundational knowledge of cybersecurity threats and network security.
+- Studied firewalls, VPNs, and network segmentation.
+- Explored security monitoring and threat detection concepts.
+- Developed an understanding of SOC operations and incident response fundamentals.
+- Completed structured cybersecurity training activities.
+
+---
+
+## CTF Challenges & Achievements
+
+### SentinelOne × WiCyS ThreatOps CTF Series 2026
+
+**Final Score: 850 Points**
+
+- Participated in hands-on cybersecurity challenges.
+- Explored threat investigation and security analysis.
+- Applied analytical thinking and problem-solving skills.
+- Strengthened practical defensive cybersecurity knowledge.
+
+---
+
+## Professional Membership
+
+### Women in CyberSecurity (WiCyS)
+
+**Professional Organization Member**
+
+- Cybersecurity community engagement
+- Continuous professional development
+- Networking and mentorship opportunities
+- Security operations career development
+
+[WiCyS Official Website](https://www.wicys.org/)
 
 ---
 
 ## Education
 
 ### Auburn University at Montgomery
-**Master of Science in Management Information Systems**  
+
+**Master of Science in Management Information Systems**
+
+Montgomery, Alabama, USA
+
 Graduated: May 2026
 
+**Relevant Coursework:**
+
+- Information Security
+- Management Information Systems
+- Database Management
+- Data Analytics
+
 ### SRK Institute of Technology
-**Bachelor of Technology in Computer Science Engineering**  
-Graduated: April 2023
+
+**Bachelor of Technology**
+
+India | 2019 – 2023
 
 ---
 
-## Career Objective
+## Continuous Professional Development
 
-Seeking an entry-level SOC Analyst or Cybersecurity Analyst opportunity where I can apply my hands-on experience with SIEM monitoring, KQL, SPL, authentication log analysis, threat detection, and incident investigation.
-
-I am committed to continuously developing practical cybersecurity skills through hands-on labs, security projects, and technical learning.
+- Advancing practical SOC investigation skills.
+- Strengthening SIEM detection and log analysis capabilities.
+- Preparing for CompTIA Security+.
+- Developing cybersecurity incident investigation case studies.
+- Exploring defensive cybersecurity tools and methodologies.
 
 ---
 
 ## Connect With Me
 
-**LinkedIn:**  
-https://www.linkedin.com/in/fhariyazunnisa-abdul
-
-**GitHub:**  
-https://github.com/fhariyaz0802-dev
-
-**Cybersecurity Portfolio Website:**  
-https://fhariyaz0802-dev.github.io/portfolio-site/
+- [Professional Portfolio](https://fhariyaz0802-dev.github.io/portfolio-site/)
+- [GitHub](https://github.com/fhariyaz0802-dev)
+- [TryHackMe](https://tryhackme.com/p/fhariyazabdul)
+- [Medium](https://medium.com/@fhariyaz0802)
+- [Email](mailto:fhariyaz0802@gmail.com)
 
 ---
 
-*Thank you for visiting my cybersecurity portfolio!*
+**Open to Entry-Level SOC Analyst and Cybersecurity Analyst Opportunities**
+
+*Learning, Investigating, Defending, and Growing in Cybersecurity.*
 
 
 
