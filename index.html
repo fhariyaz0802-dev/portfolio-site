@@ -101,6 +101,7 @@ body {
 
 .hero-content {
   flex: 1;
+  min-width: 0;
 }
 
 .hero h1 {
@@ -132,7 +133,7 @@ body {
   font-size: 15px;
   font-weight: bold;
   text-decoration: none;
-  margin-top: 5px;
+  margin: 5px 5px 5px 0;
 }
 
 .membership-label:hover {
@@ -219,6 +220,53 @@ body {
 
 .objective-card strong {
   color: var(--darkblue);
+}
+
+/* CERTIFICATIONS */
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.certification-card {
+  background: #f7faff;
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--blue);
+  border-radius: 14px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.certification-card h3 {
+  color: var(--blue);
+  font-size: 23px;
+  margin-top: 0;
+}
+
+.certification-type {
+  color: var(--darkblue);
+  font-weight: bold;
+}
+
+.certification-card h4 {
+  color: var(--darkblue);
+  margin-bottom: 8px;
+}
+
+.certification-card ul {
+  padding-left: 22px;
+}
+
+.certification-card li {
+  margin-bottom: 8px;
+}
+
+.certification-card .btn {
+  margin-top: auto;
 }
 
 /* SKILLS */
@@ -368,7 +416,7 @@ body {
   font-weight: bold;
 }
 
-/* CYBERSECURITY ARTICLES */
+/* ARTICLES */
 
 .article-card {
   background: #f7faff;
@@ -569,7 +617,8 @@ footer {
 
   .membership-card,
   .objective-card,
-  .article-card {
+  .article-card,
+  .certification-card {
     padding: 20px;
   }
 }
@@ -589,7 +638,8 @@ footer {
   }
 
   .project-grid,
-  .skills-grid {
+  .skills-grid,
+  .certification-grid {
     grid-template-columns: 1fr;
   }
 
@@ -621,6 +671,7 @@ footer {
 
     <a href="#about">About</a>
     <a href="#objective">Career Objective</a>
+    <a href="#certifications">Certifications</a>
     <a href="#skills">Skills</a>
     <a href="#internship">Internship</a>
     <a href="#projects">Projects</a>
@@ -649,8 +700,8 @@ footer {
     <h1>Fhariyazunnisa Abdul</h1>
 
     <p class="hero-subtitle">
-      Cybersecurity | Security Operations |
-      Threat Detection
+      SAL1 Certified | Cybersecurity |
+      Security Operations | Threat Detection
     </p>
 
     <p class="hero-description">
@@ -659,7 +710,8 @@ footer {
 
     <p class="hero-description">
       Splunk SIEM | Microsoft Sentinel |
-      Log Analysis | Incident Investigation
+      Alert Triage | Log Analysis |
+      Incident Investigation
     </p>
 
     <p class="hero-description">
@@ -667,11 +719,23 @@ footer {
       May 2026 Graduate
     </p>
 
+    <a href="#certifications" class="membership-label">
+      TryHackMe Security Analyst (SAL1) Certified
+    </a>
+
+    <a href="#certifications" class="membership-label">
+      SOC Level 1 Learning Path Completed
+    </a>
+
     <a href="#memberships" class="membership-label">
       Women in CyberSecurity (WiCyS) Member
     </a>
 
     <div class="hero-buttons">
+
+      <a href="#certifications" class="btn">
+        View My Certifications
+      </a>
 
       <a href="#projects" class="btn">
         View My Projects
@@ -699,6 +763,15 @@ footer {
         LinkedIn
       </a>
 
+      <a
+        href="https://tryhackme.com/p/fhariyazabdul"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline"
+      >
+        TryHackMe
+      </a>
+
     </div>
 
   </div>
@@ -716,14 +789,24 @@ footer {
     <p>
       I am a Management Information Systems graduate
       from <strong>Auburn University at Montgomery</strong>
-      with a strong foundation in cybersecurity,
-      security operations, threat detection,
-      and incident investigation.
+      with a <strong>TryHackMe Security Analyst (SAL1)
+      certification</strong> and a strong interest in
+      cybersecurity, security operations, threat detection,
+      and incident response.
+    </p>
+
+    <p>
+      I successfully earned the
+      <strong>TryHackMe Security Analyst (SAL1)
+      certification</strong> and completed the
+      <strong>SOC Level 1 Learning Path</strong>,
+      strengthening my practical defensive cybersecurity
+      and security investigation skills.
     </p>
 
     <p>
       My hands-on cybersecurity portfolio demonstrates
-      practical skills in SIEM monitoring,
+      practical skills in SIEM monitoring, alert triage,
       authentication log analysis, threat hunting,
       phishing investigation, and security incident
       documentation using <strong>Splunk,
@@ -783,11 +866,12 @@ footer {
 
     <p>
       Seeking an entry-level
-      <strong>SOC Analyst or Cybersecurity Analyst</strong>
-      position where I can apply my technical knowledge
-      and hands-on project experience in SIEM monitoring,
-      threat detection, log analysis, alert triage,
-      and incident investigation.
+      <strong>SOC Analyst, Cybersecurity Analyst,
+      or Security Operations Analyst</strong>
+      position where I can apply my technical knowledge,
+      SAL1 certification, and hands-on project experience
+      in SIEM monitoring, threat detection, log analysis,
+      alert triage, and incident investigation.
     </p>
 
     <p>
@@ -811,6 +895,180 @@ footer {
 
 </section>
 
+<!-- CERTIFICATIONS & PROFESSIONAL TRAINING -->
+
+<section class="section" id="certifications">
+
+  <h2>Certifications &amp; Professional Training</h2>
+
+  <p>
+    Exam-based cybersecurity certification and
+    hands-on defensive security training focused
+    on security operations and incident investigation.
+  </p>
+
+  <div class="certification-grid">
+
+    <!-- SAL1 CERTIFICATION -->
+
+    <article class="certification-card">
+
+      <h3>TryHackMe — Security Analyst (SAL1)</h3>
+
+      <p class="certification-type">
+        Professional Certification
+      </p>
+
+      <p>
+        <strong>Issuing Organization:</strong> TryHackMe
+      </p>
+
+      <p>
+        <strong>Issued:</strong> December 31, 2026
+      </p>
+
+      <p>
+        <strong>Credential ID:</strong>
+        THM-6b35abdf8d4853243263c16f
+      </p>
+
+      <p>
+        Successfully completed the practical,
+        exam-based Security Analyst certification,
+        demonstrating defensive cybersecurity
+        and security investigation skills.
+      </p>
+
+      <h4>Key Skills</h4>
+
+      <ul>
+
+        <li>SOC alert triage and classification.</li>
+        <li>SIEM monitoring and log analysis.</li>
+        <li>Threat detection and investigation.</li>
+        <li>Phishing email analysis.</li>
+        <li>Endpoint and network security analysis.</li>
+        <li>Incident reporting and escalation.</li>
+        <li>Indicators of compromise analysis.</li>
+
+      </ul>
+
+      <div class="project-tags">
+
+        <span class="tag">SAL1</span>
+        <span class="tag">SOC Analyst</span>
+        <span class="tag">SIEM</span>
+        <span class="tag">Alert Triage</span>
+        <span class="tag">Threat Detection</span>
+        <span class="tag">Incident Response</span>
+
+      </div>
+
+      <a
+        href="https://tryhackme.com/p/fhariyazabdul"
+        class="btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View TryHackMe Profile
+      </a>
+
+    </article>
+
+    <!-- SOC LEVEL 1 LEARNING PATH -->
+
+    <article class="certification-card">
+
+      <h3>TryHackMe — SOC Level 1 Learning Path</h3>
+
+      <p class="certification-type">
+        Certificate of Completion
+      </p>
+
+      <p>
+        <strong>Issuing Organization:</strong> TryHackMe
+      </p>
+
+      <p>
+        <strong>Completed:</strong> December 30, 2026
+      </p>
+
+      <p>
+        <strong>Training Duration:</strong>
+        65 hours and 29 minutes
+      </p>
+
+      <p>
+        Completed hands-on defensive cybersecurity
+        training focused on Security Operations Center
+        workflows, security monitoring, threat detection,
+        and incident investigation.
+      </p>
+
+      <h4>Key Learning Outcomes</h4>
+
+      <ul>
+
+        <li>Security operations fundamentals.</li>
+        <li>Network traffic analysis.</li>
+        <li>Windows and Linux security log analysis.</li>
+        <li>Endpoint security investigations.</li>
+        <li>Phishing and malware analysis fundamentals.</li>
+        <li>SIEM monitoring and alert investigation.</li>
+        <li>Incident response fundamentals.</li>
+
+      </ul>
+
+      <div class="project-tags">
+
+        <span class="tag">SOC Level 1</span>
+        <span class="tag">Blue Team</span>
+        <span class="tag">Log Analysis</span>
+        <span class="tag">Security Monitoring</span>
+        <span class="tag">Defensive Security</span>
+
+      </div>
+
+      <a
+        href="https://tryhackme.com/p/fhariyazabdul"
+        class="btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View TryHackMe Profile
+      </a>
+
+    </article>
+
+  </div>
+
+  <!-- ADDITIONAL TRAINING -->
+
+  <div class="internship-card">
+
+    <h3>Additional Professional Training</h3>
+
+    <ul>
+
+      <li>AWS Academy Cloud Foundations</li>
+      <li>Cisco CCNAv7 — Introduction to Networks</li>
+      <li>TryHackMe — Defensive Toolsmith</li>
+
+    </ul>
+
+    <h4>Continuous Professional Development</h4>
+
+    <p>
+      Currently preparing for CompTIA Security+
+      and continuing to strengthen practical
+      security operations, SIEM analysis,
+      threat detection, and incident investigation skills.
+    </p>
+
+  </div>
+
+</section>
+
 <!-- TECHNICAL SKILLS -->
 
 <section class="section" id="skills">
@@ -824,7 +1082,8 @@ footer {
       <h3>SIEM &amp; Monitoring</h3>
 
       <p>
-        Splunk, Microsoft Sentinel, SPL, KQL,
+        Splunk Enterprise, Splunk Cloud,
+        Microsoft Sentinel, SPL, KQL,
         Security Event Monitoring,
         Authentication Log Analysis
       </p>
@@ -836,10 +1095,34 @@ footer {
       <h3>Security Operations</h3>
 
       <p>
-        SOC Fundamentals, Threat Detection,
+        SOC Fundamentals, Alert Triage,
+        Alert Classification, Threat Detection,
         Brute-Force Pattern Detection,
-        Incident Investigation,
         Event Correlation, SOC Reporting
+      </p>
+
+    </div>
+
+    <div class="skill-card">
+
+      <h3>Incident Response</h3>
+
+      <p>
+        Incident Investigation, Alert Escalation,
+        Evidence Analysis, Incident Documentation,
+        Incident Response Fundamentals
+      </p>
+
+    </div>
+
+    <div class="skill-card">
+
+      <h3>Threat Intelligence</h3>
+
+      <p>
+        Indicators of Compromise (IOCs),
+        MITRE ATT&amp;CK Fundamentals,
+        VirusTotal, Threat Hunting Fundamentals
       </p>
 
     </div>
@@ -849,10 +1132,9 @@ footer {
       <h3>Network Security</h3>
 
       <p>
-        Wireshark, DNS Analysis,
-        Packet Inspection,
-        Network Traffic Analysis,
-        Threat Hunting Fundamentals
+        Wireshark, TCP/IP, DNS Analysis,
+        Packet Inspection, Network Traffic Analysis,
+        Firewalls, VPNs, Network Segmentation
       </p>
 
     </div>
@@ -863,9 +1145,32 @@ footer {
 
       <p>
         Windows Event Viewer, Sysmon,
-        Active Directory,
+        Active Directory Fundamentals,
         Windows Authentication Events,
-        Windows 11
+        Windows Security Logs
+      </p>
+
+    </div>
+
+    <div class="skill-card">
+
+      <h3>Operating Systems</h3>
+
+      <p>
+        Windows 11, Windows Security Monitoring,
+        Linux Fundamentals, Linux Log Analysis
+      </p>
+
+    </div>
+
+    <div class="skill-card">
+
+      <h3>Email Security</h3>
+
+      <p>
+        Phishing Investigation, Email Header Analysis,
+        URL Analysis, SPF, DKIM, DMARC,
+        Domain Reputation Analysis
       </p>
 
     </div>
@@ -1116,7 +1421,7 @@ footer {
 
     <article class="project-card">
 
-      <h3>3. SOC Analyst Home Lab - Splunk</h3>
+      <h3>3. SOC Analyst Home Lab — Splunk</h3>
 
       <p>
         A cybersecurity home lab focused
@@ -1672,7 +1977,20 @@ footer {
       </strong>
     </p>
 
+    <p>Montgomery, Alabama, USA</p>
+
     <p>Graduated: May 2026</p>
+
+    <h4>Relevant Coursework</h4>
+
+    <ul>
+
+      <li>Information Security</li>
+      <li>Information Systems</li>
+      <li>Database Management</li>
+      <li>Data Analytics</li>
+
+    </ul>
 
   </div>
 
@@ -1689,7 +2007,66 @@ footer {
       </strong>
     </p>
 
+    <p>India</p>
+
     <p>Graduated: April 2023</p>
+
+  </div>
+
+</section>
+
+<!-- CONTINUOUS PROFESSIONAL DEVELOPMENT -->
+
+<section class="section" id="development">
+
+  <h2>Continuous Professional Development</h2>
+
+  <div class="objective-card">
+
+    <p>
+      Committed to strengthening my practical
+      cybersecurity knowledge and developing
+      job-ready defensive security skills.
+    </p>
+
+    <ul>
+
+      <li>Preparing for CompTIA Security+.</li>
+
+      <li>
+        Advancing practical SOC investigation skills.
+      </li>
+
+      <li>
+        Strengthening Splunk and Microsoft Sentinel
+        detection capabilities.
+      </li>
+
+      <li>
+        Practicing alert triage, incident classification,
+        and escalation through cybersecurity labs.
+      </li>
+
+      <li>
+        Developing cybersecurity case studies
+        and technical documentation.
+      </li>
+
+      <li>
+        Continuing hands-on learning through TryHackMe
+        and defensive cybersecurity challenges.
+      </li>
+
+    </ul>
+
+    <a
+      href="https://tryhackme.com/p/fhariyazabdul"
+      class="btn btn-outline"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Explore My TryHackMe Profile
+    </a>
 
   </div>
 
@@ -1710,8 +2087,16 @@ footer {
 
   <p>
     Explore my cybersecurity projects,
-    technical documentation, published articles,
-    and professional profile.
+    certifications, technical documentation,
+    published articles, and professional profile.
+  </p>
+
+  <p>
+    <strong>
+      Open to Entry-Level SOC Analyst,
+      Cybersecurity Analyst, and Security Operations
+      Analyst Opportunities.
+    </strong>
   </p>
 
   <div class="contact-links">
@@ -1732,6 +2117,15 @@ footer {
       rel="noopener noreferrer"
     >
       GitHub
+    </a>
+
+    <a
+      href="https://tryhackme.com/p/fhariyazabdul"
+      class="btn btn-outline"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      TryHackMe Profile
     </a>
 
     <a
@@ -1770,6 +2164,7 @@ footer {
   <p>© 2026 Fhariyazunnisa Abdul</p>
 
   <p>
+    SAL1 Certified |
     Cybersecurity Portfolio |
     Security Operations |
     Threat Detection |
@@ -1777,7 +2172,8 @@ footer {
   </p>
 
   <p>
-    Learning, Exploring, and Growing in Cybersecurity
+    Learning, Investigating, Defending,
+    and Growing in Cybersecurity.
   </p>
 
 </footer>
@@ -1786,6 +2182,7 @@ footer {
 
 </body>
 </html>
+
 
 
 
